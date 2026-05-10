@@ -1,0 +1,21 @@
+{
+  "name": "mff-dashboard-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {"start":"expo start","android":"expo run:android","web":"expo start --web"},
+  "dependencies": {
+    "expo":"latest",
+    "expo-router":"latest",
+    "expo-notifications":"latest",
+    "expo-secure-store":"latest",
+    "expo-sharing":"latest",
+    "expo-file-system":"latest",
+    "react":"latest",
+    "react-native":"latest",
+    "@react-native-async-storage/async-storage":"latest",
+    "react-native-svg":"latest",
+    "victory-native":"latest"
+  },
+  "devDependencies": {"@babel/core":"latest"}
+}

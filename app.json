@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "MFF Dashboard Mobile",
+    "slug": "mff-dashboard-mobile",
+    "scheme": "mffdashboard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {"package":"com.sumanth.mffdashboard"},
+    "plugins": ["expo-router", "expo-notifications"]
+  }
+}
